@@ -1,2 +1,2 @@
 Âm thanh cho website Ms. Truc's Vocabulary 10
-Giọng đọc máy tính, tạo bằng Kokoro-82M (giọng bf_isabella), giấy phép Apache 2.0: https://huggingface.co/hexgrad/Kokoro-82M
+Giọng đọc máy tính, tạo bằng Kokoro-82M (giọng af_heart), giấy phép Apache 2.0: https://huggingface.co/hexgrad/Kokoro-82M
